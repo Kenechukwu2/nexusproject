@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus - Build Your Digital Future</title>
+  <link href="./output.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-[#0f172a] text-white">
+
+  <!-- nav bar -->
+  <header class="border-b border-gray-800">
+    <nav class="relative max-w-6xl mx-auto flex items-center justify-between p-4">
+
+      <!-- logo -->
+      <div class="flex items-center gap-2">
+        <div class="bg-[#3b82f6] w-9 h-9 rounded-lg flex items-center justify-center">⚡</div>
+        <span class="font-bold text-xl">Nexus</span>
+      </div>
+
+      <!-- hamburger -->
+      <input type="checkbox" id="menu" class="peer hidden">
+      <label for="menu" class="md:hidden text-2xl cursor-pointer">☰</label>
+
+      <!-- the links -->
+      <ul class="hidden peer-checked:flex md:flex flex-col md:flex-row items-center gap-4 md:gap-6
+                 absolute md:static top-full left-0 w-full md:w-auto bg-[#0f172a] md:bg-transparent
+                 p-4 md:p-0 border-b border-gray-800 md:border-0">
+        <li><a href="#home" class="hover:text-[#3b82f6]">Home</a></li>
+        <li><a href="#services" class="hover:text-[#3b82f6]">Services</a></li>
+        <li><a href="#about" class="hover:text-[#3b82f6]">About</a></li>
+        <li><a href="#contact" class="hover:text-[#3b82f6]">Contact</a></li>
+        <li><a href="#contact" class="bg-[#3b82f6] px-4 py-2 rounded-lg hover:bg-blue-600">Get Started</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- hero -->
+  <section id="home" class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center p-6 md:p-10">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+        Build Your <span class="text-[#3b82f6]">Digital</span> Future
+      </h1>
+      <p class="text-gray-400 mt-4">
+        Transform your business with cutting-edge solutions that drive growth and innovation in the digital landscape.
+      </p>
+      <div class="flex flex-wrap gap-4 mt-6">
+        <a href="#contact" class="bg-[#3b82f6] px-5 py-3 rounded-lg hover:bg-blue-600">Start Your Journey</a>
+        <a href="#about" class="border border-gray-600 px-5 py-3 rounded-lg hover:bg-[#152032]">Learn More</a>
+      </div>
+    </div>
+    <img src="hero-image.png" alt="Dashboard on a laptop" class="rounded-lg w-full">
+  </section>
+
+  <!-- services -->
+  <section id="services" class="bg-[#152032] py-12">
+    <div class="max-w-6xl mx-auto p-6 text-center">
+      <h2 class="text-3xl font-bold">Our Services</h2>
+      <p class="text-gray-400 mt-2">We provide comprehensive solutions to help your business thrive in the digital age</p>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-10 text-left">
+
+        <!-- card 1 -->
+        <div class="bg-[#0f172a] p-6 rounded-xl border border-gray-800 hover:border-[#3b82f6]">
+          <div class="bg-[#3b82f6] w-12 h-12 rounded-lg flex items-center justify-center text-xl">💻</div>
+          <h3 class="font-bold text-lg mt-4">Web Development</h3>
+          <p class="text-gray-400 mt-2">Custom websites and web applications built with modern technologies for optimal performance.</p>
+        </div>
+
+        <!-- card 2 -->
+        <div class="bg-[#0f172a] p-6 rounded-xl border border-gray-800 hover:border-[#22c55e]">
+          <div class="bg-[#22c55e] w-12 h-12 rounded-lg flex items-center justify-center text-xl">📱</div>
+          <h3 class="font-bold text-lg mt-4">Mobile Apps</h3>
+          <p class="text-gray-400 mt-2">Native and cross-platform mobile applications that deliver exceptional user experiences.</p>
+        </div>
+
+        <!-- card 3 -->
+        <div class="bg-[#0f172a] p-6 rounded-xl border border-gray-800 hover:border-[#a855f7]">
+          <div class="bg-[#a855f7] w-12 h-12 rounded-lg flex items-center justify-center text-xl">📊</div>
+          <h3 class="font-bold text-lg mt-4">Digital Marketing</h3>
+          <p class="text-gray-400 mt-2">Strategic marketing campaigns that boost your online presence and drive conversions.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section id="about" class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center p-6 py-12">
+    <img src="about-image.png" alt="Our team working" class="rounded-lg w-full">
+    <div>
+      <h2 class="text-3xl font-bold">About Nexus</h2>
+      <p class="text-gray-400 mt-4">
+        We are a forward-thinking technology company dedicated to helping businesses navigate the digital
+        transformation journey. With years of experience and a passion for innovation, we deliver solutions that matter.
+      </p>
+      <div class="flex gap-12 mt-6">
+        <div>
+          <p class="text-3xl font-bold text-[#3b82f6]">150+</p>
+          <p class="text-gray-400">Projects Completed</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold text-[#22c55e]">98%</p>
+          <p class="text-gray-400">Client Satisfaction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact -->
+  <section id="contact" class="bg-[#152032] py-12">
+    <div class="max-w-4xl mx-auto p-6 text-center">
+      <h2 class="text-3xl font-bold">Get In Touch</h2>
+      <p class="text-gray-400 mt-2">Ready to start your project? Let's discuss how we can help you achieve your goals.</p>
+
+      <div class="grid md:grid-cols-2 gap-8 mt-10 text-left bg-[#0f172a] p-6 rounded-xl">
+
+        <!-- my contact info -->
+        <div class="flex flex-col gap-4">
+          <p>✉️ nwobucontact@gmail.com</p>
+          <p>📞 8139728844</p>
+          <p>📍 No 20 Collan Ave, Wonderland</p>
+        </div>
+
+        <!-- form -->
+        <form class="flex flex-col gap-4">
+          <input type="text" placeholder="Your Name" class="bg-[#152032] p-3 rounded-lg outline-none">
+          <input type="email" placeholder="Your Email" class="bg-[#152032] p-3 rounded-lg outline-none">
+          <textarea placeholder="Your Message" rows="4" class="bg-[#152032] p-3 rounded-lg outline-none"></textarea>
+          <button type="submit" class="bg-[#3b82f6] p-3 rounded-lg hover:bg-blue-600">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="border-t border-gray-800">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 p-6">
+      <div class="flex items-center gap-2">
+        <div class="bg-[#3b82f6] w-8 h-8 rounded-lg flex items-center justify-center">⚡</div>
+        <span class="font-bold">Nexus</span>
+      </div>
+      <p class="text-gray-400 text-sm">© 2024 Nexus. All rights reserved.</p>
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-[#3b82f6]">🐦</a>
+        <a href="#" class="hover:text-[#3b82f6]">💼</a>
+        <a href="#" class="hover:text-[#3b82f6]">🐙</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
